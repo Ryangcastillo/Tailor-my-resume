@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Tailor-my-resume/Tailor-my-resume.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

@@ -1,0 +1,27 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    "outDir": "./",
+
+    // Environment Settings
+    "module": "es6",
+    "target": "es6",
+    "lib": ["dom", "es6"],
+
+    // Other Outputs
+    "sourceMap": false,
+    "declaration": false,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Recommended Options
+    "strict": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": ["app.ts"],
+  "exclude": ["node_modules"]
+}
